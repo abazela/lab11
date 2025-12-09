@@ -1,0 +1,23 @@
+.list-container {
+  border: 1px solid #aaa;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 8px 0;
+  padding: 8px;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  margin-left: 10px;
+}
